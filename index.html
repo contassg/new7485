@@ -4,36 +4,121 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ALAN VICTOR IBIAPINA VIANA COSTURAS</title>
+
     <style>
-        body {
+        * {
             margin: 0;
+            padding: 0;
+            box-sizing: border-box;
             font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #111;
+            color: #fff;
+            padding: 20px;
             text-align: center;
         }
-        header {
-            background-color: #222;
-            color: #fff;
-            padding: 30px 10px;
-        }
-        h1 {
-            margin: 0;
+
+        header h1 {
             font-size: 28px;
         }
+
+        nav {
+            background: #444;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd700;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9') no-repeat center/cover;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 2px 2px 5px black;
+        }
+
+        .hero h2 {
+            font-size: 32px;
+        }
+
         .container {
             padding: 40px 20px;
+            max-width: 1100px;
+            margin: auto;
         }
-        .info {
-            font-size: 18px;
-            margin: 15px 0;
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 26px;
         }
-        footer {
-            background-color: #222;
-            color: #fff;
-            padding: 15px;
-            position: fixed;
+
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            width: 300px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .card img {
             width: 100%;
-            bottom: 0;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            padding: 15px;
+        }
+
+        .card p {
+            padding: 0 15px 15px;
+        }
+
+        .contact {
+            text-align: center;
+            font-size: 18px;
+        }
+
+        footer {
+            background: #111;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .services {
+                flex-direction: column;
+                align-items: center;
+            }
         }
     </style>
 </head>
@@ -43,14 +128,58 @@
     <h1>ALAN VICTOR IBIAPINA VIANA COSTURAS</h1>
 </header>
 
-<div class="container">
-    <p class="info">Serviços de costura com qualidade e dedicação.</p>
-    <p class="info">📞 Telefone: (11) 96952-0672</p>
-    <p class="info">📍 Endereço: Av. Estações Unidas, 224</p>
+<nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#contato">Contato</a>
+</nav>
+
+<section class="hero">
+    <h2>Qualidade em Costura Profissional</h2>
+</section>
+
+<div class="container" id="sobre">
+    <h2 class="section-title">Sobre Nós</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">
+        Especializados em serviços de costura em geral, oferecemos ajustes, reformas e confecção com acabamento de alta qualidade. 
+        Trabalhamos com dedicação para garantir a satisfação de cada cliente.
+    </p>
+</div>
+
+<div class="container" id="servicos">
+    <h2 class="section-title">Nossos Serviços</h2>
+
+    <div class="services">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952">
+            <h3>Ajustes de Roupas</h3>
+            <p>Barra, cintura, mangas e ajustes personalizados.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1593032465175-481ac7f401a0">
+            <h3>Reformas</h3>
+            <p>Renovação de peças antigas com acabamento profissional.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519">
+            <h3>Costura Sob Medida</h3>
+            <p>Peças feitas conforme sua necessidade e estilo.</p>
+        </div>
+    </div>
+</div>
+
+<div class="container" id="contato">
+    <h2 class="section-title">Contato</h2>
+    <div class="contact">
+        <p>📞 (11) 96952-0672</p>
+        <p>📍 Av. Estações Unidas, 224</p>
+    </div>
 </div>
 
 <footer>
-    <p>&copy; 2026 - Todos os direitos reservados</p>
+    <p>&copy; 2026 - ALAN VICTOR IBIAPINA VIANA COSTURAS</p>
 </footer>
 
 </body>
