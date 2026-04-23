@@ -69,7 +69,7 @@ function App() {
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <button
-              onClick={() => openWhatsApp('Olá! Preciso de ajuda para resolver um problema.')}
+              onClick={() => openWhatsApp('Olá! Gostaria de falar com um atendente.')}
               className="bg-pink-500 hover:bg-pink-600 text-white px-8 py-4 rounded-full text-lg font-semibold transition-all duration-200 hover:shadow-xl hover:shadow-pink-200 active:scale-95 flex items-center gap-3"
             >
               <MessageCircle className="w-5 h-5" />
